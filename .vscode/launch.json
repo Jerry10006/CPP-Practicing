@@ -3,16 +3,13 @@
     "configurations": [
         {
             "name": "F5 Debug C++",
-            "type": "cppdbg",
+            "type": "lldb",
             "request": "launch",
-            "program": "${fileDirname}/${fileBasenameNoExtension}", // 編譯後可執行檔
+            "program": "${fileDirname}/${fileBasenameNoExtension}",
             "args": [],
-            "stopAtEntry": false,
             "cwd": "${fileDirname}",
-            "environment": [],
-            "externalConsole": true,        
-            "MIMode": "lldb",
-            "preLaunchTask": "Build C++"      // F5 自動先編譯
+            "terminal": "integrated",
+            "preLaunchTask": "Build C++"
         }
     ]
 }
